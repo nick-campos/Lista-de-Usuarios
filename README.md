@@ -1,25 +1,18 @@
-# Lista de Usuários
+# User Management App
 
-Aplicação simples em React para exibir e ocultar uma lista de usuários.
-
-## Funcionalidades
-
-- Botão para mostrar/ocultar lista
-- Lista com 3 usuários cadastrados
-
-## Como executar
-```bash
-npm install
-npm start
-```
+Aplicação em React para gerenciamento de usuários com operações CRUD.
 
 ## Tecnologias
-
 - React
+- JavaScript
 - CSS
 
-## Conceitos utilizados
+## Funcionalidades
+- Listagem de usuários
+- Cadastro
+- Edição
+- Exclusão
 
-- useState
-- Renderização condicional
-- Eventos onClick
+## Como rodar
+npm install
+npm start
